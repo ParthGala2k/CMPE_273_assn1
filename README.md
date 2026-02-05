@@ -17,7 +17,7 @@ A minimal distributed system with two services communicating over HTTP.
 
 1. Clone the repository and navigate to the project directory:
    ```bash
-   cd distributed_sys_assn1
+   cd CMPE_273_assn1
    ```
 
 2. Create and activate a virtual environment:
